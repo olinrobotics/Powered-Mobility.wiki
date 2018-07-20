@@ -1,5 +1,8 @@
 # Libraries
 
+- [Intel Realsense](https://github.com/intel-ros/realsense)
+- (LIDAR) [URG Node](http://wiki.ros.org/urg_node)
+
 # Setup Wheelchair ...
 
 In `/etc/network/interfaces`:
