@@ -38,8 +38,8 @@ This document outlines some of the basic chair operations, including bringup/shu
 8. Launch visualizations:
     1. (Groundstation) `ros_setup 192.168.16.51 192.168.16.61`
     2. `launch rviz`
-        a. Select "camera_link"
-        b. Add "point_cloud2"
+        1. Select "camera_link"
+        2. Add "point_cloud2"
 9. CAN related configurations: TODO
 
 
