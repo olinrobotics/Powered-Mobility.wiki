@@ -54,7 +54,7 @@ TODO
 1. Launch:
 TODO
 2. Buttons:
-<img src="figures/controller_2_with_labels.png" width="50%"/>
+<img src="figures/controller_2_with_labels.png"/>
 
 ### April Tag
 1. Launch:
