@@ -42,7 +42,27 @@ This document outlines some of the basic chair operations, including bringup/shu
         2. Add "point_cloud2"
 9. CAN related configurations: TODO
 
+## Maneuvering the Wheelchair
 
+### Keyboard Controls
+1. Launch:
+TODO
+2. Buttons:
+TODO
+
+### Xbox360 Controller
+1. Launch:
+TODO
+2. Buttons:
+
+
+### April Tag
+1. Launch:
+TODO
+2. Buttons:
+E-STOP
+
+## Connecting the E-Stop
 
 
 # Shutdown
