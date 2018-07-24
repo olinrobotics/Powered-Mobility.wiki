@@ -54,7 +54,7 @@ TODO
 1. Launch:
 TODO
 2. Buttons:
-
+![](figures/controller_2_with_labels)
 
 ### April Tag
 1. Launch:
