@@ -14,6 +14,8 @@ This document outlines some of the basic chair operations, including bringup/shu
     
 ## Software
 
+**NOTE: Device names, usernames, and IP addresses used are specific to our devices, project, and project members. Please modify names and IPs accordingly.**
+
 1. Make sure your ground station laptop is connected to OLIN-ROBOTICS.
 2. ssh into the NUC and the Raspberry Pi.
     1. (NUC) `ssh lair@192.168.16.61`
@@ -54,7 +56,7 @@ TODO
 1. Launch:
 TODO
 2. Buttons:
-
+<img src="figures/controller_2_with_labels.png"/>
 
 ### April Tag
 1. Launch:
